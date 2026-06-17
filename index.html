@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="password">
+  <div class="transition-overlay"></div>
+  <div class="page-shell">
+    <div class="password-wrapper">
+      <div class="stars-bg"></div>
+      
+      <div class="password-card glass-morphism">
+        <div class="photo-container">
+          <div class="photo-frame">
+            <img src="image\photo19.jpeg" alt="Friend">
+          </div>
+        </div>
+
+        <div class="keypad-wrapper">
+          <h2>Enter Passcode</h2>
+          
+          <div class="passcode-display" id="passcodeDisplay">
+            <div class="passcode-dot"></div>
+            <div class="passcode-dot"></div>
+            <div class="passcode-dot"></div>
+            <div class="passcode-dot"></div>
+          </div>
+
+          <div class="keypad">
+            <button onclick="addDigit(1)">1</button>
+            <button onclick="addDigit(2)">2</button>
+            <button onclick="addDigit(3)">3</button>
+            <button onclick="addDigit(4)">4</button>
+            <button onclick="addDigit(5)">5</button>
+            <button onclick="addDigit(6)">6</button>
+            <button onclick="addDigit(7)">7</button>
+            <button onclick="addDigit(8)">8</button>
+            <button onclick="addDigit(9)">9</button>
+            <button onclick="addDigit(0)">0</button>
+          </div>
+
+          <div class="keypad-controls">
+            <button onclick="deleteDigit()" class="control">←</button>
+            <button onclick="clearCode()" class="control">C</button>
+          </div>
+
+          <button onclick="checkPasscode()" class="btn-unlock">UNLOCK</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

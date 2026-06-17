@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Letter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="letter">
+  <div class="transition-overlay"></div>
+  <div class="page-shell">
+    <div class="letter-wrapper">
+      <div class="letter-card glass-morphism">
+        <div class="letter-header">
+          <span class="trophy">🏆</span>
+          <h2>To My Best Friend</h2>
+          <span class="camera">📷</span>
+        </div>
+
+        <div class="letter-content">
+          <div class="letter-left">
+            <img src="image\photo11.jpeg" alt="Special Photo" class="letter-photo">
+          </div>
+
+          <div class="letter-right">
+            <div class="letter-text" id="letterText"></div>
+          </div>
+        </div>
+
+        <div class="letter-footer">
+          <p>Signed,</p>
+          <p>Your Joker🤡</p>
+          <div class="ribbon-decoration"></div>
+        </div>
+      </div>
+
+      <button onclick="transitionTo('final.html')" class="btn-primary">Continue →</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

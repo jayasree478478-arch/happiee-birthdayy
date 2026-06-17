@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wrong Passcode</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="wrong">
+  <div class="transition-overlay"></div>
+  <div class="page-shell">
+    <div class="wrong-wrapper">
+      <h1>WRONG PASSCODE</h1>
+      <div class="penguins-container">
+        <div class="penguin">🐧</div>
+        <div class="penguin">🐧</div>
+        <div class="penguin">🐧</div>
+      </div>
+      <p>Bro, that's not the password 😎</p>
+      <button onclick="transitionTo('index.html')" class="btn-primary">TRY AGAIN</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

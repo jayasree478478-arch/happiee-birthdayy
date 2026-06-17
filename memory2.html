@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memories 2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="memory2">
+  <div class="transition-overlay"></div>
+  <div class="page-shell">
+    <div class="memory-wrapper">
+      <h2>Moments I Treasure With You</h2>
+      
+      <div class="memory-wall">
+        <svg class="memory-string" viewBox="0 0 1000 60">
+          <path d="M 0 30 Q 250 10, 500 30 T 1000 30" stroke="#3B82F6" stroke-width="2" fill="none"/>
+          <path d="M 0 30 Q 250 10, 500 30 T 1000 30" stroke="#FACC15" stroke-width="1" fill="none" opacity="0.5"/>
+        </svg>
+        
+        <div class="polaroid-group">
+          <div class="polaroid" style="--index: 0; --rotation: 5deg;">
+            <img src="image\photo3.jpeg" alt="Memory">
+            <div class="note">Konjam kuni pa eta madikithu 🥲</div>
+          </div>
+          <div class="polaroid" style="--index: 1; --rotation: -6deg;">
+            <img src="image\photo12.jpeg" alt="Memory">
+            <div class="note">Yaru athu petcha mavana 🔍</div>
+          </div>
+          <div class="polaroid" style="--index: 2; --rotation: 4deg;">
+            <img src="image\photo13.jpeg" alt="Memory">
+            <div class="note">Good Times, Great Memories ⭐</div>
+          </div>
+          <div class="polaroid" style="--index: 3; --rotation: -7deg;">
+            <img src="image\photo14.jpeg" alt="Memory">
+            <div class="note">Thambi konjo orama niluga apro nai pudikira vandi vanthu thuki potu poira poraga🐕</div>
+          </div>
+          <div class="polaroid" style="--index: 4; --rotation: 3deg;">
+            <img src="image\photo4.jpeg" alt="Memory">
+            <div class="note">Am a Barbie girl 👯</div>
+          </div>
+        </div>
+      </div>
+
+      <button onclick="transitionTo('memory3.html')" class="btn-primary">Next →</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
